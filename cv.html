@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Diego Casas — Mobile Software Engineer · Résumé</title>
-<meta name="description" content="Résumé of Diego Casas Alvarado, Mobile Software Engineer (Android) with 8+ years of experience — Kotlin, Jetpack Compose, clean architecture, CI/CD.">
+<title>Diego Casas — Mobile Software Engineer, Android &amp; iOS · Résumé</title>
+<meta name="description" content="Résumé of Diego Casas Alvarado, Mobile Software Engineer (native Android and iOS) with 8+ years of experience — Kotlin, Swift, AI-assisted engineering with Claude Code, skills and MCP.">
 <link rel="canonical" href="https://calculatuvela.github.io/cv.html">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://calculatuvela.github.io/cv.html">
-<meta property="og:title" content="Diego Casas — Mobile Software Engineer · Android">
-<meta property="og:description" content="8+ years building Android apps at scale for banking, payments and e-commerce — Kotlin, Jetpack Compose, clean architecture, CI/CD.">
+<meta property="og:title" content="Diego Casas — Mobile Software Engineer · Android &amp; iOS">
+<meta property="og:description" content="8+ years building mobile apps for real estate, banking, payments and e-commerce — Kotlin, Swift, AI-assisted engineering with Claude Code.">
 <meta name="theme-color" content="#FAF3E8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1A1411" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -72,6 +72,8 @@
   .project ul { margin: 8px 0 0; padding-left: 18px; }
   .project li { font-size: 0.9rem; margin-bottom: 3px; }
 
+  .project + .project { margin-top: 12px; }
+
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
   .edu-item { margin-bottom: 8px; }
   .edu-item .d { font-weight: 700; font-size: 0.92rem; }
@@ -98,7 +100,9 @@
     a { color: #000; }
     header.cv .contact a, .job .rc .co, .apps-tag, h2.sec, header.cv .role { color: #000; }
     header.cv { border-color: #000; }
-    .job, .project { break-inside: avoid; }
+    .job, .project, .edu-item { break-inside: avoid; }
+    .project { padding: 10px 14px; }
+    .project ul { margin-top: 4px; }
     h2.sec { break-after: avoid; }
   }
 </style>
@@ -121,7 +125,7 @@
 <div class="sheet">
   <header class="cv">
     <h1>Diego Casas Alvarado</h1>
-    <p class="role">Mobile Software Engineer · Android</p>
+    <p class="role">Mobile Software Engineer · Android &amp; iOS · AI-Assisted Engineering</p>
     <div class="contact">
       <a href="mailto:casas.diego@outlook.com">casas.diego@outlook.com</a>
       <a href="https://www.linkedin.com/in/diegocasas90/">linkedin.com/in/diegocasas90</a>
@@ -132,20 +136,20 @@
 
   <section class="blk">
     <h2 class="sec">Summary</h2>
-    <p class="summary">Mobile Software Engineer with 8+ years designing, building and shipping Android apps at scale for banking, payments and e-commerce — from Walmart and HSBC to Zillow. Expert in Kotlin and Jetpack Compose, with deep experience in clean and modular architecture, MVVM/MVI, Coroutines &amp; Flow, dependency injection and comprehensive testing (unit, UI and snapshot). I own the full delivery lifecycle: architecture, implementation, code review, CI/CD and automated Play Store releases. Some iOS (Swift). Native Spanish, advanced English.</p>
+    <p class="summary">Mobile Software Engineer with 8+ years shipping native apps for real estate, banking, payments and <span style="white-space:nowrap">e-commerce</span>, from Walmart and HSBC to Zillow. Expert in Kotlin and Jetpack Compose, also working in native iOS with Swift and SwiftUI. I use Claude Code every day as part of how I build: I write the project context, skills and hooks that guide it, connect it to tools through MCP, and hold its output to the same tests, static analysis and code review as any other code. Outside work I run two products in production end to end: an Android app on Google Play and an online store. Currently studying for a master's in AI.</p>
   </section>
 
   <section class="blk">
     <h2 class="sec">Technical Skills</h2>
     <dl class="skills">
-      <dt>Languages</dt><dd>Kotlin, Java, Swift</dd>
+      <dt>Languages</dt><dd>Kotlin, Swift, Java, TypeScript, SQL</dd>
+      <dt>AI-assisted engineering</dt><dd>Claude Code (custom skills, hooks, project context files), MCP integrations, AI-assisted code review and testing, quality gates for AI-generated code</dd>
       <dt>Android</dt><dd>Jetpack Compose, Coroutines &amp; Flow, Hilt / Dagger, Room, Navigation, WorkManager, Paging, ViewModel / LiveData, DataStore</dd>
+      <dt>iOS</dt><dd>Swift, SwiftUI, CocoaPods, Alamofire</dd>
       <dt>Architecture</dt><dd>Clean Architecture, MVVM, MVI, SOLID, multi-module, modularization</dd>
-      <dt>APIs &amp; Data</dt><dd>Retrofit, Ktor, GraphQL, REST, SQLite</dd>
-      <dt>Testing</dt><dd>JUnit, MockK, Mockito, Espresso, UI Automator, snapshot / screenshot testing, Robolectric</dd>
-      <dt>CI/CD &amp; Tooling</dt><dd>GitHub Actions, Bitrise, Jenkins, Gradle (Kotlin DSL), Detekt, Jacoco, Firebase Crashlytics</dd>
-      <dt>iOS</dt><dd>Swift, CocoaPods, Alamofire</dd>
-      <dt>Ways of working</dt><dd>Agile / Scrum &amp; Kanban, code review, mentorship, cross-functional collaboration</dd>
+      <dt>APIs &amp; Data</dt><dd>Retrofit, Ktor, GraphQL, REST, SQLite, Supabase / PostgreSQL</dd>
+      <dt>Testing</dt><dd>JUnit, MockK, Mockito, Espresso, UI Automator, Robolectric, snapshot tests</dd>
+      <dt>CI/CD &amp; Tooling</dt><dd>GitHub Actions, Bitrise, Jenkins, Gradle (Kotlin DSL), Detekt, Jacoco, Crashlytics</dd>
     </dl>
   </section>
 
@@ -157,10 +161,11 @@
       <div class="meta">Remote, México</div>
       <ul>
         <li>Lead end-to-end feature development on <em>Zillow: Homes For Sale &amp; Rent</em> within a 150+ engineer organization.</li>
+        <li>Work in both native codebases, Android (Kotlin, Jetpack Compose) and iOS (Swift, SwiftUI).</li>
+        <li>Use Claude in daily development, with skills and MCP integrations, along with AI-assisted on-call tooling.</li>
         <li>Drive improvements in modularization and increase automated test coverage across the codebase.</li>
         <li>Build with Clean Architecture, Anvil, Coroutines &amp; Flow, Jetpack Compose and MVVM; write and maintain unit, UI and snapshot tests.</li>
       </ul>
-      <div class="tech"><span class="apps-tag">App:</span> Zillow: Homes For Sale &amp; Rent</div>
     </div>
 
     <div class="job">
@@ -170,7 +175,7 @@
         <li>Led engineers and made key project decisions; conducted technical interviews.</li>
         <li>Delivered new features, bug fixes and performance optimizations for the myWGU app.</li>
       </ul>
-      <div class="tech">Coroutines &amp; Flow · Room · LiveData · MVVM · Jetpack Compose · Dagger Hilt · Mockito · Espresso &nbsp;·&nbsp; <span class="apps-tag">App:</span> myWGU</div>
+      <div class="tech">Coroutines &amp; Flow · Room · LiveData · MVVM · Jetpack Compose · Hilt · Mockito · Espresso &nbsp;·&nbsp; <span class="apps-tag">App:</span> myWGU</div>
     </div>
 
     <div class="job">
@@ -213,14 +218,23 @@
   </section>
 
   <section class="blk">
-    <h2 class="sec">Featured Personal Project</h2>
+    <h2 class="sec">Products I Own End to End</h2>
     <div class="project">
       <div class="rc">CalculaTuVela — Android app for candle makers <span style="font-family:var(--font-mono);font-size:0.72rem;font-weight:400;color:var(--ink-soft);">· calculatuvela.github.io</span></div>
       <ul>
-        <li>Solo end-to-end product: recipes, inventory, expenses and a pricing calculator, built with Kotlin &amp; Jetpack Compose.</li>
-        <li>Multi-module clean architecture (Hilt, Room, MVVM, Coroutines/Flow) with JVM unit tests and Robolectric UI tests, gated by Detekt in CI.</li>
-        <li>Automated the release pipeline: <b>GitHub Actions builds a signed AAB and publishes it to Google Play via the Play Developer API</b> — one-click releases, no manual uploads.</li>
-        <li>Live on Google Play since October 2026, after a closed test with 12+ testers and feedback-driven releases.</li>
+        <li>Sole engineer, from product decisions to release: recipes, inventory, expenses and a pricing calculator. <b>On Google Play in 26 countries</b> since October 2026.</li>
+        <li>Kotlin and Jetpack Compose in a 23-module clean architecture (Hilt, Room, Coroutines/Flow), with layouts that adapt to phones and tablets and 800+ automated tests.</li>
+        <li><b>Built with Claude Code under enforced quality gates:</b> custom skills for Android review, test review and pre-merge validation, hooks that run static analysis on every change, and CI that blocks on tests, screenshot comparisons and Detekt.</li>
+        <li>Release pipeline in GitHub Actions: runs the tests, builds the signed AAB and publishes it to Google Play, with staged production rollouts.</li>
+      </ul>
+    </div>
+    <div class="project">
+      <div class="rc">Alitta — online store and inventory panel <span style="font-family:var(--font-mono);font-size:0.72rem;font-weight:400;color:var(--ink-soft);">· alitta.mx</span></div>
+      <ul>
+        <li>Sole engineer of the public site and the staff panel for catalog, stock and photos, live since 2026 (Astro, Svelte, TypeScript, Supabase/PostgreSQL, Cloudflare).</li>
+        <li>Access rules enforced in the database: row-level security, roles and mandatory MFA for administrators, covered by automated permission tests.</li>
+        <li><b>Ran a security audit with Claude Code and fixed every high and medium finding</b>; added encrypted backups with a rehearsed restore and secret scanning on every pull request.</li>
+        <li>Built a product-photo tool in Python and Swift that uses Apple's Vision framework to cut out the product and place it on a studio background.</li>
       </ul>
     </div>
   </section>
@@ -228,6 +242,10 @@
   <div class="two">
     <section class="blk">
       <h2 class="sec">Education</h2>
+      <div class="edu-item">
+        <div class="d">MSc, Artificial Intelligence (in progress)</div>
+        <div class="s">Universidad Virtual del Estado de Guanajuato</div>
+      </div>
       <div class="edu-item">
         <div class="d">MSc, Technology &amp; Computer Engineering</div>
         <div class="s">Universidad Autónoma de Aguascalientes</div>
